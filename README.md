@@ -100,7 +100,3 @@ The same five prompts were submitted to both tools.
 The experiment compared Perplexity AI and Gemini AI using five identical prompts. Both tools produced useful technical responses with good accuracy, creativity, reasoning, speed and engineering usefulness. However, their outputs require fact-checking to identify possible hallucinations.
 
 
-## Result
-
-The experiment compared Perplexity AI and Gemini AI using five identical prompts. Both tools produced useful technical responses with good accuracy, creativity, reasoning, speed and engineering usefulness. However, their outputs require fact-checking to identify possible hallucinations.
-
